@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>个人博客</title>
+    <link>https://example.com</link>
+    <description>一个用 Vite + React + TailwindCSS 搭建的个人博客</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 12 Jul 2026 08:17:16 GMT</lastBuildDate>
+
+    <item>
+      <title>用 Vite 搭建极速前端项目</title>
+      <link>https://example.com/post/vite-fast-frontend</link>
+      <guid isPermaLink="false">https://example.com/post/vite-fast-frontend</guid>
+      <category>前端工程化</category>
+      <description>Vite 凭借原生 ES 模块与按需编译，带来了近乎瞬时的冷启动体验。本文梳理它的工作原理，以及如何用它搭建一个现代前端项目。</description>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>React 18 并发渲染浅析</title>
+      <link>https://example.com/post/react18-concurrent</link>
+      <guid isPermaLink="false">https://example.com/post/react18-concurrent</guid>
+      <category>React</category>
+      <description>React 18 引入的并发特性让 UI 渲染可以被打断、恢复甚至放弃。本文用通俗的方式聊聊 concurrent rendering 到底解决了什么问题。</description>
+      <pubDate>Sun, 05 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>TailwindCSS 的工程化实践</title>
+      <link>https://example.com/post/tailwind-engineering</link>
+      <guid isPermaLink="false">https://example.com/post/tailwind-engineering</guid>
+      <category>CSS</category>
+      <description>TailwindCSS 的原子化思路让样式与组件紧密耦合，也带来了如何组织、复用样式的新问题。本文分享一些在真实项目里的工程化实践。</description>
+      <pubDate>Sun, 28 Jun 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Markdown 写作的最佳实践</title>
+      <link>https://example.com/post/markdown-best-practices</link>
+      <guid isPermaLink="false">https://example.com/post/markdown-best-practices</guid>
+      <category>写作</category>
+      <description>Markdown 让写作者专注于内容本身。但要让文档既好看又好维护，仍有一些值得遵守的约定。</description>
+      <pubDate>Sat, 20 Jun 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

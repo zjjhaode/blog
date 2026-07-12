@@ -1,0 +1,85 @@
+@import 'highlight.js/styles/github.css';
+@import 'highlight.js/styles/github-dark.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  body {
+    @apply bg-white text-gray-900 transition-colors duration-200 dark:bg-gray-950 dark:text-gray-100;
+  }
+  /* 让 hljs 暗色主题在深色背景下生效 */
+  .dark .hljs {
+    background: transparent;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-3xl px-5;
+  }
+  .tag-pill {
+    @apply inline-flex items-center rounded-full bg-gray-100 px-2.5 py-0.5 text-xs font-medium text-gray-700 transition-colors hover:bg-accent hover:text-white dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-accent-dark;
+  }
+}
+
+/* 文章正文排版：用 Tailwind typography 类名等价的手写样式 */
+.prose-blog {
+  @apply text-[1.05rem] leading-[1.85] text-gray-700 dark:text-gray-300;
+}
+.prose-blog h1,
+.prose-blog h2,
+.prose-blog h3,
+.prose-blog h4 {
+  @apply mt-9 mb-3 font-bold text-gray-900 dark:text-gray-100;
+}
+.prose-blog h1 {
+  @apply text-3xl;
+}
+.prose-blog h2 {
+  @apply text-2xl border-b border-gray-200 pb-1 dark:border-gray-800;
+}
+.prose-blog h3 {
+  @apply text-xl;
+}
+.prose-blog p {
+  @apply my-4;
+}
+.prose-blog a {
+  @apply text-accent underline decoration-accent/40 underline-offset-2 hover:decoration-accent dark:text-accent-dark;
+}
+.prose-blog ul {
+  @apply my-4 list-disc space-y-1 pl-6;
+}
+.prose-blog ol {
+  @apply my-4 list-decimal space-y-1 pl-6;
+}
+.prose-blog blockquote {
+  @apply my-5 border-l-4 border-accent pl-4 italic text-gray-600 dark:text-gray-400;
+}
+.prose-blog code {
+  @apply rounded bg-gray-100 px-1.5 py-0.5 font-mono text-[0.85em] text-gray-800 dark:bg-gray-800 dark:text-gray-200;
+}
+.prose-blog pre {
+  @apply my-5 overflow-x-auto rounded-lg bg-gray-50 p-4 text-sm leading-relaxed dark:bg-gray-900;
+}
+.prose-blog pre code {
+  @apply bg-transparent p-0 text-inherit;
+}
+.prose-blog img {
+  @apply my-5 rounded-lg;
+}
+.prose-blog hr {
+  @apply my-8 border-gray-200 dark:border-gray-800;
+}
+.prose-blog table {
+  @apply my-5 w-full border-collapse text-sm;
+}
+.prose-blog th,
+.prose-blog td {
+  @apply border border-gray-200 px-3 py-1.5 dark:border-gray-800;
+}
