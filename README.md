@@ -112,4 +112,3 @@ blog/
   时还需把 `vite.config.ts` 的 `base` 设为 `'/blog/'`，并用 `<BrowserRouter basename="/blog">`。
 
 > 部署前记得把 `site.config.ts` 里的 `url` 改成实际域名，RSS 里的链接才会正确。
-
